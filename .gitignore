@@ -1,0 +1,53 @@
+# Build output
+build/
+out/
+
+# Claude
+.claude/
+CLAUDE.md
+
+# Misc
+docs/
+
+# CMake generated
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# FetchContent downloads / dependency cache
+_deps/
+.cache/
+
+# Database files
+*.db
+*.sqlite
+
+# IDE / editor
+.vscode/settings.json
+.vs/
+*.user
+*.suo
+*.sdf
+
+# Compiled binaries
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+*.exp
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db

@@ -1,0 +1,31 @@
+{
+  "crops": [
+    {
+      "id": "glowwheat",
+      "name": "Glowwheat",
+      "seasons": ["spring", "summer"],
+      "growthDays": 4,
+      "baseValue": 40,
+      "seedCost": 10,
+      "waterRequired": true
+    },
+    {
+      "id": "moonpods",
+      "name": "Moonpods",
+      "seasons": ["summer", "autumn"],
+      "growthDays": 6,
+      "baseValue": 75,
+      "seedCost": 20,
+      "waterRequired": true
+    },
+    {
+      "id": "nocturnips",
+      "name": "Nocturnips",
+      "seasons": ["autumn", "winter"],
+      "growthDays": 5,
+      "baseValue": 55,
+      "seedCost": 15,
+      "waterRequired": true
+    }
+  ]
+}

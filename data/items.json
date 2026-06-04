@@ -1,0 +1,103 @@
+{
+  "items": [
+    {
+      "id": "glowwheat",
+      "name": "Glowwheat",
+      "category": "crop",
+      "stackSize": 99,
+      "baseValue": 40,
+      "spriteSheet": "assets/sprites/items.png",
+      "spriteRect": {"x": 0, "y": 0, "w": 16, "h": 16}
+    },
+    {
+      "id": "moonpods",
+      "name": "Moonpods",
+      "category": "crop",
+      "stackSize": 99,
+      "baseValue": 75,
+      "spriteSheet": "assets/sprites/items.png",
+      "spriteRect": {"x": 16, "y": 0, "w": 16, "h": 16}
+    },
+    {
+      "id": "nocturnips",
+      "name": "Nocturnips",
+      "category": "crop",
+      "stackSize": 99,
+      "baseValue": 55,
+      "spriteSheet": "assets/sprites/items.png",
+      "spriteRect": {"x": 32, "y": 0, "w": 16, "h": 16}
+    },
+    {
+      "id": "glowwheat_seed",
+      "name": "Glowwheat Seeds",
+      "category": "seed",
+      "stackSize": 99,
+      "baseValue": 5,
+      "plantsCropId": "glowwheat",
+      "spriteSheet": "assets/sprites/items.png",
+      "spriteRect": {"x": 0, "y": 16, "w": 16, "h": 16}
+    },
+    {
+      "id": "moonpod_seed",
+      "name": "Moonpod Seeds",
+      "category": "seed",
+      "stackSize": 99,
+      "baseValue": 10,
+      "plantsCropId": "moonpods",
+      "spriteSheet": "assets/sprites/items.png",
+      "spriteRect": {"x": 16, "y": 16, "w": 16, "h": 16}
+    },
+    {
+      "id": "nocturnip_seed",
+      "name": "Nocturnip Seeds",
+      "category": "seed",
+      "stackSize": 99,
+      "baseValue": 8,
+      "plantsCropId": "nocturnips",
+      "spriteSheet": "assets/sprites/items.png",
+      "spriteRect": {"x": 32, "y": 16, "w": 16, "h": 16}
+    },
+    {
+      "id": "glowbrew",
+      "name": "Glowbrew",
+      "category": "crafted",
+      "stackSize": 20,
+      "baseValue": 180,
+      "spriteSheet": "assets/sprites/items.png",
+      "spriteRect": {"x": 48, "y": 0, "w": 16, "h": 16}
+    },
+    {
+      "id": "cultivator",
+      "name": "Cultivator",
+      "category": "tool",
+      "toolType": "cultivator",
+      "maxDurability": -1,
+      "stackSize": 1,
+      "baseValue": 0,
+      "spriteSheet": "assets/sprites/items.png",
+      "spriteRect": {"x": 0, "y": 32, "w": 16, "h": 16}
+    },
+    {
+      "id": "hydropulse",
+      "name": "Hydropulse",
+      "category": "tool",
+      "toolType": "hydropulse",
+      "maxDurability": 20,
+      "stackSize": 1,
+      "baseValue": 0,
+      "spriteSheet": "assets/sprites/items.png",
+      "spriteRect": {"x": 16, "y": 32, "w": 16, "h": 16}
+    },
+    {
+      "id": "harvester_gauntlet",
+      "name": "Harvester Gauntlet",
+      "category": "tool",
+      "toolType": "harvester_gauntlet",
+      "maxDurability": -1,
+      "stackSize": 1,
+      "baseValue": 0,
+      "spriteSheet": "assets/sprites/items.png",
+      "spriteRect": {"x": 32, "y": 32, "w": 16, "h": 16}
+    }
+  ]
+}
